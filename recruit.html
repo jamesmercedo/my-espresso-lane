@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Espresso Lane</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body id="top">
+    <header>
+        <!-- <a href="index3.html" <h1>Espresso Lane </h1></a> -->
+        <nav>
+
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#menu-section">Menu</a>
+            <a href="index.html#access">Access</a>
+            <a href="recruit.html">Recruit</a>
+
+        </nav>
+    </header>
+
+
+    <main class="main">
+        <section class="recruit">
+            <h2 class="section-title">スタッフ募集</h2>
+            <p class="section-text">
+                Espresso Lane では一緒に働くスタッフを募集しています。<br />
+                下記フォームよりご応募ください。
+            </p>
+
+            <form action="confirm. php" method="post" class="form">
+                <div class="form-group">
+                    <label for="name">お名前</label>
+                    <input type="text" id="name" name="name" required />
+                </div>
+                <div class="form-group">
+                    <label for="name">メールアドレス</label>
+                    <input type="email" id="email" name="email" required />
+                </div>
+                <div class="form-group">
+                    <label for="tel">電話番号</label>
+                    <input type="tel" id="tel" name="tel" required />
+                </div>
+                <div class="form-group">
+                    <label for="position">希望職種</label>
+                    <select id=" position" name="position">
+                        <option value="">選択してください</option>
+                        <option value="hall">ホールスタッフ</option>
+                        <option value="kitchen">キッチンスタッフ</option>
+                        <option value="barista">バリスタ</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">志望動機</label>
+                    <textarea id="message" name="message" row="5"></textarea>
+                </div>
+
+                <div class="form=submit">
+                    <button type="submit">送信する</button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="backtoTop">
+            <a href="#top">▲</a>
+        </div>
+
+        <p>Espresso Lane</p>
+
+        <p>住所：〒123-4567　福岡県北九州市小倉北区**********</p>
+        <p>電話番号：TEL093-123-4567</p>
+
+        <p><small>&copy; 2026 Espresso Lane. All rights reserved.</small></p>
+    </footer>
+</body>
+
+</html>

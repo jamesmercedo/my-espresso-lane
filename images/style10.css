@@ -1,0 +1,226 @@
+body {
+    font-family: 'Serif', 'Palatino', Georgia, serif;
+    margin: 0;
+    color: #362828;
+    line-height: 1.6;
+    font-size: 16px;
+    /* margin: 0 auto;
+    width: auto; */
+}
+
+
+.text-center {
+    text-align: center;
+}
+
+.red-title {
+    color: #C91C1C;
+    font-weight: normal;
+    text-align: center;
+}
+
+header {
+    text-align: center;
+    padding: 20px 0;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+
+}
+
+.header-list {
+    font-size: larger;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #C91C1C;
+}
+
+/* .header-list {
+    overflow-x:  auto;
+    scroll-snap-type: mandatory; */
+/* display: inline-flex ; */
+/* justify-content: space-between;
+    gap: 30px; */
+/* display:none; */
+
+/* } */
+
+
+
+.menu-grid {
+    display: grid;
+    /* place-items: center; */
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    /* gap: 20px; */
+    /* gap: 30px; */
+    margin-top: 20px;
+    text-align: center;
+    margin: 0 auto 0 -39px;
+    /* width: auto; */
+
+}
+
+/* recruit */
+.recruit-cta {
+    background-color: #fff;
+    text-align: center;
+}
+
+.recruit-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #C91C1C;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50vh;
+    font-family: 'Serif', 'Palatino', Georgia, serif;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.recruit-btn:hover {
+    background-color: #1c0233;
+}
+
+.section-text {
+    text-align: center;
+    margin-bottom: 2rem;
+
+}
+
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 20px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+    color: #BF7777;
+    font-family: 'Serif', 'Palatino', Georgia, serif;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    font-family: inherit;
+    background-color: #fff;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border: 2px solid#615cab;
+
+}
+
+textarea {
+    resize: vertical;
+}
+
+button[type="submit"] {
+    display: block;
+    margin: 30px auto 0;
+    padding: 12px 30px;
+    background-color: #C91C1C;
+    color: #fff;
+    border: none;
+    border-radius: 50vh;
+    font-family: 'Serif', 'Palatino', Georgia, serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+
+}
+
+button[type="submit"]:hover {
+    background-color: #2f4c57;
+}
+
+footer {
+    background-color: #C91C1C;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    /* Maintains the aspect ratio */
+}
+
+/* .container{
+    font-size: 10px;
+    text-align: right;
+} */
+@media (max-width: 640px) {
+    .menu-grid {
+        display: block;
+    }
+
+    .menu-item img {
+        margin: 0 20px;
+        text-align: left;
+        margin: 0 10px;
+    }
+
+    /* .text-center {
+        font-size: 14px;
+    } */
+
+
+    .access h2 {
+        text-align: center;
+        color: #C91C1C;
+    }
+
+    /* .access address, */
+    /* .access p {
+        text-align: center;
+    } */
+
+    /* .container {
+        text-align: center;
+        margin: 30px;
+
+    }       */
+    .recruit-staff {
+        text-align: center;
+        margin-bottom: 10px;
+        /* font-size: x-large;
+            font-weight: 300; */
+    }
+
+
+    /* iframe {
+        margin: 0 20px
+
+    } */
+}
